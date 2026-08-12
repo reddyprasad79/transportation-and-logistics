@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Login — Stackly Logistics</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-showcase">
+      <a class="auth-logo" href="index.html"><img src="images/logo.svg" alt="Stackly Logistics"></a>
+      <div class="auth-orb orb-a"></div><div class="auth-orb orb-b"></div>
+      <div class="auth-intro">
+        <p class="auth-kicker">STACKLY LOGISTICS PORTAL</p>
+        <h1>Move business<br>with <em>certainty.</em></h1>
+        <p>One secure workspace for shipment visibility, documents, quotes and fleet operations.</p>
+      </div>
+      <div class="auth-benefits">
+        <article><span>⌾</span><div><strong>Secure access</strong><p>Enterprise-grade protection for every account.</p></div></article>
+        <article><span>↯</span><div><strong>Live operations</strong><p>See shipment status and delivery milestones in real time.</p></div></article>
+        <article><span>◌</span><div><strong>Always supported</strong><p>Our dispatch team is ready when your cargo needs attention.</p></div></article>
+      </div>
+    </section>
+
+    <section class="auth-form-zone">
+      <a class="auth-back" href="index.html">← Back to website</a>
+      <div class="auth-form-wrap">
+        <p class="auth-kicker">WELCOME BACK</p>
+        <h2>Sign in to your workspace</h2>
+        <p class="auth-subtitle">Choose your portal and enter your credentials.</p>
+        <div class="role-picker" role="group" aria-label="Select portal">
+          <button type="button" class="role-card active" data-role="client"><span class="role-icon">●</span><b>Client</b><small>Track your freight</small></button>
+          <button type="button" class="role-card" data-role="admin"><span class="role-icon admin">◈</span><b>Admin</b><small>Manage operations</small></button>
+        </div>
+        <form id="login-form-submit" class="auth-form">
+          <input id="selected-role" type="hidden" value="client">
+          <label for="login-email">Email address</label>
+          <div class="auth-input"><span>✉</span><input id="login-email" type="email" placeholder="name@company.com" required></div>
+          <label for="login-pass">Password</label>
+          <div class="auth-input"><span>●</span><input id="login-pass" type="password" placeholder="Enter your password" required><button type="button" class="show-password" aria-label="Show password">◉</button></div>
+          <div class="auth-options"><label><input type="checkbox" checked> Remember me</label><a href="404.html">Forgot password?</a></div>
+          <button class="auth-submit" type="submit">Sign in <span>→</span></button>
+        </form>
+        <div class="auth-divider"><span>or continue with</span></div>
+        <div class="auth-social"><a href="404.html">G <span>Google</span></a><a href="404.html">▣ <span>Microsoft</span></a></div>
+      </div>
+    </section>
+  </main>
+  <script src="js/main.js"></script>
+</body>
+</html>

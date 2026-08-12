@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Control Tower — Stackly Logistics Operations</title>
+  <meta name="description" content="Salem Operations Control Tower Dashboard for Fleet Telemetry, Dispatch Management, and Real-time Route Monitoring." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- SITE HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Stackly Logo" />
+      </a>
+      
+      <button class="nav-toggle" aria-label="Toggle navigation">☰ Menu</button>
+      
+      <nav class="site-nav">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="services.html">Services</a>
+        <a class="nav-link" href="features.html">Features</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="nav-link" href="blog.html">Blog</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-signin btn-sm" href="login.html">🚪 Sign In</a>
+        <a class="btn btn-amber btn-sm" href="get-started.html">🚀 Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding: 2.5rem 0 5rem 0;">
+    <div class="container">
+      
+      <!-- ADMIN TOP BAR -->
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 2.5rem;" class="reveal reveal-fade-up">
+        <div>
+          <div class="location-badge"><span class="badge-pulse"></span> Salem Control Tower • Online</div>
+          <h1 style="font-family: var(--font-heading); font-size: 2.4rem; font-weight: 800; margin-top: 0.4rem;">
+            Fleet Operations &amp; <span class="gradient-text-amber">Dispatch Monitoring</span>
+          </h1>
+          <p style="color: var(--text-muted); font-size: 0.95rem;">
+            Control Center ID: STK-ADM-SALEM-01 • Salem, Tamil Nadu Central Hub
+          </p>
+        </div>
+
+        <div style="display: flex; gap: 1rem;">
+          <a class="btn btn-amber btn-sm" href="get-started.html">🚀 New Dispatch Entry</a>
+          <a class="btn btn-secondary btn-sm" href="404.html">Export Data 📊</a>
+        </div>
+      </div>
+
+      <!-- METRICS GRID -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; margin-bottom: 3rem;" class="reveal reveal-scale">
+        <div style="background: var(--bg-card); border: 1px solid var(--border-glass); padding: 1.8rem; border-radius: var(--radius-lg);">
+          <div style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700;">Total Active Fleet Trucks</div>
+          <div style="font-family: var(--font-heading); font-size: 2.8rem; font-weight: 900; color: var(--accent-amber); margin: 0.4rem 0;">512</div>
+          <div style="font-size: 0.85rem; color: var(--accent-amber);">486 active on highway corridors</div>
+        </div>
+
+        <div style="background: var(--bg-card); border: 1px solid var(--border-glass); padding: 1.8rem; border-radius: var(--radius-lg);">
+          <div style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700;">Salem Dispatches Today</div>
+          <div style="font-family: var(--font-heading); font-size: 2.8rem; font-weight: 900; color: var(--accent-cyan); margin: 0.4rem 0;">148</div>
+          <div style="font-size: 0.85rem; color: var(--accent-cyan);">Zero delay events logged</div>
+        </div>
+      </div>
+
+      <!-- DISPATCH MANAGEMENT TABLE -->
+      <div style="background: var(--bg-card); border: 1px solid var(--border-glass); border-radius: var(--radius-lg); padding: 2rem;" class="reveal reveal-fade-up">
+        <h3 style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem;">Live Dispatch Queue</h3>
+        <div style="overflow-x: auto;">
+          <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.9rem;">
+            <thead>
+              <tr style="border-bottom: 1px solid var(--border-glass); color: var(--text-muted);">
+                <th style="padding: 1rem;">Truck ID &amp; Driver</th>
+                <th style="padding: 1rem;">Route Corridor</th>
+                <th style="padding: 1rem;">Cargo Type</th>
+                <th style="padding: 1rem;">Current Speed</th>
+                <th style="padding: 1rem;">Control Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom: 1px solid var(--border-glass);">
+                <td style="padding: 1rem;"><strong style="color: var(--accent-amber);">STK-TRK-408</strong> (Selvam M.)</td>
+                <td style="padding: 1rem;">Salem Hub → Bengaluru Tech Park</td>
+                <td style="padding: 1rem;">Textile Freight (FTL)</td>
+                <td style="padding: 1rem; color: var(--accent-amber); font-weight: 700;">68 km/h</td>
+                <td style="padding: 1rem;"><a class="btn btn-amber btn-sm" href="get-started.html">Manage Dispatch 🚀</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a class="brand" href="index.html">
+          <img src="images/logo.svg" alt="Stackly Logo" />
+        </a>
+        <p>Stackly Logistics — Salem, Tamil Nadu, India.</p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Quick Links</h5>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Stackly</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="contact.html">Contact Salem Hub</a></li>
+          <li><a href="blog.html">Industry Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Salem HQ</h5>
+        <p style="color: var(--text-muted); font-size: 0.9rem;">
+          142 Junction Road, Salem, Tamil Nadu - 636004, India.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Social Media</h5>
+        <div class="social-links">
+          <a class="social-icon" href="404.html">f</a>
+          <a class="social-icon" href="404.html">𝕏</a>
+          <a class="social-icon" href="404.html">◎</a>
+          <a class="social-icon" href="404.html">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
